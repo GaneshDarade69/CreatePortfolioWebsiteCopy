@@ -145,7 +145,7 @@ export function Contact() {
           viewport={{ once: true }}
           className="mt-20 pt-8 border-t border-white/10 text-center text-white/60"
         >
-          <p>© 2026 UI/UX Designer Portfolio. Designed with passion.</p>
+          <p>Thank you for visiting my portfolio website! © 2026 Ganesh Darade. Designed with passion.</p>
         </motion.div>
       </div>
     </section>
