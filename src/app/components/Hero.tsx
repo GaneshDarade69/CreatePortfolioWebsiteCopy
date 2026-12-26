@@ -161,15 +161,7 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.8 }}
           >
             <a
-              href="https://dribbble.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-white/70 hover:text-white transition-colors duration-300"
-            >
-              <Dribbble size={24} />
-            </a>
-            <a
-              href="https://behance.net"
+              href="https://dribbble.com/ganesh-darade"
               target="_blank"
               rel="noopener noreferrer"
               className="text-white/70 hover:text-white transition-colors duration-300"
