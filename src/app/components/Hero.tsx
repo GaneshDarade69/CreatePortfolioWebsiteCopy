@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { ArrowDown, Dribbble, Linkedin, Mail } from 'lucide-react';
 import { motion } from 'motion/react';
-import { ImageWithFallback } from './figma/ImageWithFallback';
+import ganeshPhoto from 'figma:asset/7fa061f4d30a236e6ecbb6b84d7a266c6e5cde09.png';
 
 export function Hero() {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
@@ -104,8 +104,8 @@ export function Hero() {
               transition={{ duration: 0.8, delay: 0.4 }}
               whileHover={{ scale: 1.05 }}
             >
-              <ImageWithFallback
-                src="https://images.unsplash.com/photo-1672685667592-0392f458f46f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdCUyMGhlYWRzaG90fGVufDF8fHx8MTc2Nzg4MzgwN3ww&ixlib=rb-4.1.0&q=80&w=1080"
+              <img
+                src={ganeshPhoto}
                 alt="Ganesh Darade"
                 className="w-full h-full object-cover"
               />
