@@ -35,7 +35,7 @@ export function Contact() {
         >
           <h2 className="text-5xl md:text-7xl mb-6">Let's Work Together</h2>
           <p className="text-xl text-white/70 max-w-3xl mx-auto">
-            Have a project in mind? I'd love to hear from you. Let's create something amazing together.
+            Have a design project in mind? I'd love to help bring your vision to life. Let's create something beautiful together.
           </p>
         </motion.div>
 
@@ -51,7 +51,7 @@ export function Contact() {
             <div>
               <h3 className="text-3xl mb-6">Get in Touch</h3>
               <p className="text-white/70 mb-8">
-                Feel free to reach out through any of these channels. I'm always open to discussing new projects, creative ideas, or opportunities.
+                Feel free to reach out through any of these channels. I'm always open to discussing new design projects, creative collaborations, or opportunities.
               </p>
             </div>
 
@@ -122,7 +122,7 @@ export function Contact() {
                   required
                   rows={6}
                   className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-xl focus:outline-none focus:border-purple-500 transition-colors duration-300 text-white resize-none"
-                  placeholder="Tell me about your project..."
+                  placeholder="Tell me about your design project..."
                 />
               </div>
 
@@ -145,7 +145,7 @@ export function Contact() {
           viewport={{ once: true }}
           className="mt-20 pt-8 border-t border-white/10 text-center text-white/60"
         >
-          <p>© 2026 Portfolio. Built with React and Tailwind CSS.</p>
+          <p>© 2026 UI/UX Designer Portfolio. Designed with passion.</p>
         </motion.div>
       </div>
     </section>

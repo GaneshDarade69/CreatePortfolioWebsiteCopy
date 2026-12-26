@@ -1,22 +1,22 @@
 import { motion } from 'motion/react';
-import { Code, Palette, Rocket } from 'lucide-react';
+import { Palette, Users, Lightbulb } from 'lucide-react';
 
 export function About() {
   const features = [
     {
-      icon: <Code size={32} />,
-      title: 'Clean Code',
-      description: 'Writing maintainable and scalable code that stands the test of time',
-    },
-    {
       icon: <Palette size={32} />,
-      title: 'Beautiful Design',
-      description: 'Creating visually stunning interfaces that users love to interact with',
+      title: 'User-Centered Design',
+      description: 'Creating intuitive interfaces that prioritize user needs and deliver exceptional experiences',
     },
     {
-      icon: <Rocket size={32} />,
-      title: 'Fast Performance',
-      description: 'Optimizing every detail for lightning-fast load times and smooth interactions',
+      icon: <Users size={32} />,
+      title: 'Research & Testing',
+      description: 'Conducting thorough user research and usability testing to validate design decisions',
+    },
+    {
+      icon: <Lightbulb size={32} />,
+      title: 'Creative Solutions',
+      description: 'Solving complex problems with innovative design thinking and creative approaches',
     },
   ];
 
@@ -34,8 +34,8 @@ export function About() {
         >
           <h2 className="text-5xl md:text-7xl mb-6">About Me</h2>
           <p className="text-xl text-white/70 max-w-3xl mx-auto">
-            I'm a passionate developer and designer focused on building exceptional digital experiences.
-            With expertise in modern web technologies, I bring ideas to life through code and creativity.
+            I'm a passionate UI/UX designer dedicated to crafting beautiful, user-friendly digital experiences.
+            With a focus on human-centered design, I transform complex problems into elegant, intuitive solutions.
           </p>
         </motion.div>
 

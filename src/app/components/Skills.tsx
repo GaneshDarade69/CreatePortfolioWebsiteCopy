@@ -3,33 +3,33 @@ import { motion } from 'motion/react';
 export function Skills() {
   const skillCategories = [
     {
-      category: 'Frontend',
+      category: 'Design Tools',
       skills: [
-        { name: 'React', level: 95 },
-        { name: 'TypeScript', level: 90 },
-        { name: 'Next.js', level: 88 },
-        { name: 'Tailwind CSS', level: 92 },
-        { name: 'JavaScript', level: 95 },
+        { name: 'Figma', level: 95 },
+        { name: 'Adobe XD', level: 90 },
+        { name: 'Sketch', level: 85 },
+        { name: 'Adobe Illustrator', level: 88 },
+        { name: 'Adobe Photoshop', level: 92 },
       ],
     },
     {
-      category: 'Backend',
+      category: 'UI/UX Skills',
       skills: [
-        { name: 'Node.js', level: 85 },
-        { name: 'Express', level: 82 },
-        { name: 'MongoDB', level: 80 },
-        { name: 'PostgreSQL', level: 78 },
-        { name: 'REST APIs', level: 88 },
+        { name: 'Wireframing', level: 95 },
+        { name: 'Prototyping', level: 93 },
+        { name: 'User Research', level: 88 },
+        { name: 'Usability Testing', level: 85 },
+        { name: 'Information Architecture', level: 90 },
       ],
     },
     {
-      category: 'Tools & Others',
+      category: 'Design Systems',
       skills: [
-        { name: 'Git', level: 90 },
-        { name: 'Figma', level: 85 },
-        { name: 'Docker', level: 75 },
-        { name: 'AWS', level: 70 },
-        { name: 'CI/CD', level: 78 },
+        { name: 'Component Libraries', level: 92 },
+        { name: 'Design Tokens', level: 88 },
+        { name: 'Style Guides', level: 90 },
+        { name: 'Accessibility (WCAG)', level: 85 },
+        { name: 'Responsive Design', level: 95 },
       ],
     },
   ];
@@ -48,7 +48,7 @@ export function Skills() {
         >
           <h2 className="text-5xl md:text-7xl mb-6">Skills & Expertise</h2>
           <p className="text-xl text-white/70 max-w-3xl mx-auto">
-            Technologies and tools I work with to bring ideas to life
+            Design tools and methodologies I use to create exceptional user experiences
           </p>
         </motion.div>
 

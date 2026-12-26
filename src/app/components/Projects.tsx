@@ -1,47 +1,44 @@
 import { motion } from 'motion/react';
-import { ExternalLink, Github } from 'lucide-react';
+import { ExternalLink, Eye } from 'lucide-react';
 import { ImageWithFallback } from './figma/ImageWithFallback';
-import { useEffect, useState } from 'react';
 
 export function Projects() {
-  const [images, setImages] = useState<string[]>([]);
-
   const projects = [
     {
-      title: 'E-Commerce Platform',
-      description: 'A full-featured online shopping platform with cart, checkout, and payment integration',
-      tags: ['React', 'Node.js', 'MongoDB', 'Stripe'],
-      imageQuery: 'ecommerce website',
+      title: 'E-Commerce Mobile App',
+      description: 'Modern shopping experience with intuitive navigation and seamless checkout flow',
+      tags: ['Mobile Design', 'User Flow', 'Prototyping', 'Figma'],
+      imageQuery: 'ecommerce mobile app',
     },
     {
-      title: 'Task Management App',
-      description: 'Collaborative task management tool with real-time updates and team features',
-      tags: ['Next.js', 'TypeScript', 'Prisma', 'PostgreSQL'],
-      imageQuery: 'task management app',
+      title: 'SaaS Dashboard',
+      description: 'Clean and intuitive dashboard design for data visualization and analytics',
+      tags: ['Dashboard', 'Data Viz', 'UI Design', 'Design System'],
+      imageQuery: 'dashboard interface',
     },
     {
-      title: 'Portfolio Website',
-      description: 'Modern portfolio website with smooth animations and responsive design',
-      tags: ['React', 'Tailwind CSS', 'Framer Motion'],
-      imageQuery: 'portfolio website design',
+      title: 'Banking App Redesign',
+      description: 'Reimagined banking experience focused on accessibility and ease of use',
+      tags: ['Fintech', 'UX Research', 'Wireframing', 'Prototyping'],
+      imageQuery: 'banking app design',
     },
     {
-      title: 'Social Media Dashboard',
-      description: 'Analytics dashboard for tracking social media metrics and engagement',
-      tags: ['React', 'Chart.js', 'REST API'],
-      imageQuery: 'analytics dashboard',
+      title: 'Food Delivery App',
+      description: 'Engaging food ordering experience with beautiful visuals and smooth interactions',
+      tags: ['Mobile UI', 'User Testing', 'Interaction Design'],
+      imageQuery: 'food delivery app',
     },
     {
-      title: 'Weather Application',
-      description: 'Real-time weather app with forecasts and interactive maps',
-      tags: ['React', 'OpenWeather API', 'Mapbox'],
-      imageQuery: 'weather app interface',
+      title: 'Fitness App Interface',
+      description: 'Motivating fitness tracking app with personalized workout plans',
+      tags: ['Health & Fitness', 'UI Design', 'Gamification'],
+      imageQuery: 'fitness app interface',
     },
     {
-      title: 'Fitness Tracker',
-      description: 'Track workouts, set goals, and monitor progress over time',
-      tags: ['React Native', 'Firebase', 'Redux'],
-      imageQuery: 'fitness tracker app',
+      title: 'Social Media Platform',
+      description: 'Fresh take on social networking with focus on meaningful connections',
+      tags: ['Social', 'User Experience', 'Design Thinking'],
+      imageQuery: 'social media app',
     },
   ];
 
@@ -59,7 +56,7 @@ export function Projects() {
         >
           <h2 className="text-5xl md:text-7xl mb-6">Featured Projects</h2>
           <p className="text-xl text-white/70 max-w-3xl mx-auto">
-            A selection of my recent work showcasing different skills and technologies
+            A showcase of my recent design work across different platforms and industries
           </p>
         </motion.div>
 
@@ -79,7 +76,7 @@ export function Projects() {
                   alt={project.title}
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent rounded-[5px]" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent" />
               </div>
               
               <div className="p-6">
@@ -102,15 +99,15 @@ export function Projects() {
                     href="#"
                     className="flex items-center gap-2 text-white/70 hover:text-white transition-colors duration-300"
                   >
-                    <Github size={18} />
-                    Code
+                    <Eye size={18} />
+                    View Case Study
                   </a>
                   <a
                     href="#"
                     className="flex items-center gap-2 text-white/70 hover:text-white transition-colors duration-300"
                   >
                     <ExternalLink size={18} />
-                    Live Demo
+                    Live
                   </a>
                 </div>
               </div>
