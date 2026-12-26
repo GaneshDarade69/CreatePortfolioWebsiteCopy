@@ -1,6 +1,7 @@
 import { motion } from 'motion/react';
 import { ExternalLink, Eye } from 'lucide-react';
 import { ImageWithFallback } from './figma/ImageWithFallback';
+import { CakeCoutureProject } from './CakeCoutureProject';
 
 export function Projects() {
   const projects = [
@@ -61,6 +62,7 @@ export function Projects() {
         </motion.div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <CakeCoutureProject />
           {projects.map((project, index) => (
             <motion.div
               key={index}
