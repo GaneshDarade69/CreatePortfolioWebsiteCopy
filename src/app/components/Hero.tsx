@@ -1,10 +1,12 @@
 import { useEffect, useState } from 'react';
 import { ArrowDown, Dribbble, Linkedin, Mail } from 'lucide-react';
 import { motion } from 'motion/react';
-import ganeshPhoto from 'figma:asset/7fa061f4d30a236e6ecbb6b84d7a266c6e5cde09.png';
+
+const ganeshPhoto = new URL('./ganesh-darade-profile.jpg', import.meta.url).href;
 
 export function Hero() {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
+  const [photoFailed, setPhotoFailed] = useState(false);
 
   useEffect(() => {
     const handleMouseMove = (e: MouseEvent) => {
@@ -104,11 +106,18 @@ export function Hero() {
               transition={{ duration: 0.8, delay: 0.4 }}
               whileHover={{ scale: 1.05 }}
             >
-              <img
-                src={ganeshPhoto}
-                alt="Ganesh Darade"
-                className="w-full h-full object-cover"
-              />
+              {photoFailed ? (
+                <span className="grid h-full place-items-center bg-purple-950 text-4xl text-white" role="img" aria-label="Ganesh Darade">
+                  GD
+                </span>
+              ) : (
+                <img
+                  src={ganeshPhoto}
+                  alt="Ganesh Darade"
+                  className="w-full h-full object-cover object-top"
+                  onError={() => setPhotoFailed(true)}
+                />
+              )}
             </motion.div>
           </motion.div>
 
