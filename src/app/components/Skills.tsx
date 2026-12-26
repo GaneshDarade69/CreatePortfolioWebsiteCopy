@@ -6,10 +6,10 @@ export function Skills() {
       category: 'Design Tools',
       skills: [
         { name: 'Figma', level: 95 },
-        { name: 'Adobe XD', level: 90 },
-        { name: 'Sketch', level: 85 },
-        { name: 'Adobe Illustrator', level: 88 },
-        { name: 'Adobe Photoshop', level: 92 },
+        { name: 'Blender', level: 88 },
+        { name: 'Framer', level: 90 },
+        { name: 'Spline', level: 85 },
+        { name: 'Photoshop', level: 92 },
       ],
     },
     {

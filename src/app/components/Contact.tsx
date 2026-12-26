@@ -16,9 +16,9 @@ export function Contact() {
   };
 
   const contactInfo = [
-    { icon: <Mail size={24} />, label: 'Email', value: 'hello@example.com' },
-    { icon: <Phone size={24} />, label: 'Phone', value: '+91 98765 43210' },
-    { icon: <MapPin size={24} />, label: 'Location', value: 'Mumbai, India' },
+    { icon: <Mail size={24} />, label: 'Email', value: 'ganeshdarade656@gmail.com' },
+    { icon: <Phone size={24} />, label: 'Phone', value: '+91 9322818685' },
+    { icon: <MapPin size={24} />, label: 'Location', value: 'Sindkhed Raja' },
   ];
 
   return (
