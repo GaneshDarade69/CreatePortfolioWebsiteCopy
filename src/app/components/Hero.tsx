@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { ArrowDown, Dribbble, Linkedin, Mail } from 'lucide-react';
 import { motion } from 'motion/react';
+import { ImageWithFallback } from './figma/ImageWithFallback';
 
 export function Hero() {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
@@ -73,6 +74,44 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
+          {/* Profile Photo with Text */}
+          <motion.div
+            className="mb-12"
+            initial={{ opacity: 0, scale: 0.8 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.8 }}
+          >
+            <motion.p
+              className="text-2xl md:text-3xl text-white/60 mb-4"
+              initial={{ opacity: 0, y: -20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.2 }}
+            >
+              Hello My Name Is
+            </motion.p>
+            <motion.h2
+              className="text-4xl md:text-5xl mb-8 bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent"
+              initial={{ opacity: 0, y: -20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.3 }}
+            >
+              Ganesh Darade
+            </motion.h2>
+            <motion.div
+              className="mx-auto w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden border-4 border-purple-500/30 shadow-2xl shadow-purple-500/20"
+              initial={{ opacity: 0, scale: 0.8 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.8, delay: 0.4 }}
+              whileHover={{ scale: 1.05 }}
+            >
+              <ImageWithFallback
+                src="https://images.unsplash.com/photo-1672685667592-0392f458f46f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdCUyMGhlYWRzaG90fGVufDF8fHx8MTc2Nzg4MzgwN3ww&ixlib=rb-4.1.0&q=80&w=1080"
+                alt="Ganesh Darade"
+                className="w-full h-full object-cover"
+              />
+            </motion.div>
+          </motion.div>
+
           <motion.h1
             className="text-6xl md:text-8xl lg:text-9xl mb-6"
             initial={{ opacity: 0, y: 50 }}
