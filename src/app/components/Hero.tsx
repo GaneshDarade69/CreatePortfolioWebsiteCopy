@@ -187,7 +187,7 @@ export function Hero() {
               <Linkedin size={24} />
             </a>
             <a
-              href="mailto:hello@example.com"
+              href="mailto:ganeshdarade656@gmail.com"
               className="text-white/70 hover:text-white transition-colors duration-300"
             >
               <Mail size={24} />
