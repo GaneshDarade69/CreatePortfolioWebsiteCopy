@@ -114,7 +114,7 @@ export function Hero() {
                 <img
                   src={ganeshPhoto}
                   alt="Ganesh Darade"
-                  className="w-full h-full object-cover object-top"
+                  className="w-[116%] max-w-none h-full object-cover object-top"
                   onError={() => setPhotoFailed(true)}
                 />
               )}
